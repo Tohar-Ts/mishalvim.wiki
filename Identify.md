@@ -100,3 +100,55 @@ Otherwise, if the guide chooses to give access to a new form for the volunteer, 
 5. The default language is Hebrew. No other languages will be supported.
 
 
+
+# personas
+Who are we designing for?
+### <u>Olaf:</u>
+
+He is a volunteer in the Mishlavim program.
+
+He has some kind of mental disability (like autism).
+Therefore, he might have trouble with reading / writing.
+
+He knows how to use a smartphone, but he feels more comfortable with simple and very clear apps.
+
+**His pain points are:**
+
+* small buttons and items.
+* too much text.
+* He cannot see his previous answers and review them.
+
+**His Goals:**
+
+To be able to answer an accessible form alone and review his previous answers.
+
+### <u>Anna:</u>
+
+She is a guide in the Mishlavim program.
+
+She is responsible for a group of approximately 15 volunteers.
+
+She wants to help her volunteers be as independent as possible.
+
+She meets the volunteers regularly and checks their progress.
+
+**Her pain points are:**
+
+* Hard to review previous forms that were filled
+* Difficulty keeping track of her volunteers progress
+* Has difficulty with technology
+
+### <u>Elsa:</u>
+
+She is the admin of the Mishlavim program.
+
+She manages both the volunteers and the guides.
+
+She needs to be able to edit the forms and the lists of the guides and volunteers
+
+**Her pain points are:**
+
+* must deal with many forms, volunteers and guiders.
+* cannot track changes easily and have no effective way to do it right now.
+
+
