@@ -14,9 +14,12 @@
 6. Once all questions have been answered - the user can click to save & send .
 7. The System saves answers and sends the finished form to the guide.
 8. The system will redirect the User back to the view forms page.
+
 **Alternate Flows:**  In stage 5, If there are additional questions to answer or if the User wants to edit an answer - he returns to stage 2.
+
 **Exception Flows:** User closed the app without saving - all temporary changes will be deleted.
 If a Guide and a volunteer try to fill out the same form, the system will block the guide and pop out a relevant message.
+
 **Post Conditions:** The User and the guide will be able to see the saved answers.
 
 ### Name: “Add new form”
