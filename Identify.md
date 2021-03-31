@@ -79,3 +79,24 @@ Otherwise, if the guide chooses to give access to a new form for the volunteer, 
 **Exception Flows:** Guide closed the app without saving - all temporary changes will be deleted.
 
 **Post conditions:**  All changes will be saved in the database and both admin and volunteer will see the update.
+
+# requirements
+### non-Functional:
+
+1. The volunteers can only access forms that the guide assigned to him.
+2. The font in the application will be large and in contrast colors.
+3. The application will boot up in 5 seconds.
+4. Admin can add, edit and view forms.
+5. Volunteers can fill out forms and review their old answers. 
+6. Guide can fill a volunteer form on his behalf.
+7. Only a guide can add new volunteers and assign them a username and password.
+
+### Functional:
+
+1. The volunteers will login to the system with email address and password.
+2. The system will support 3 user types: volunteers, guides and admin
+3. The system will only support android version 7.0 (nougat) and above.
+4. There will be a logo of the Bat-Ami organization on the loading screen.
+5. The default language is Hebrew. No other languages will be supported.
+
+
