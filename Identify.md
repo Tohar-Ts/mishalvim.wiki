@@ -1,8 +1,8 @@
 # Use case Diagram
 
 #  Use case Templates
-### <u>Name: “Fill out form”</u>
-**Brief Description:** The guide or volunteer will select and open a form and will be able to fill out the various questions presented in the form with answers.
+### <u>Name:</u> “Fill out form”
+**<u>Brief Description:</u>** The guide or volunteer will select and open a form and will be able to fill out the various questions presented in the form with answers.
 
 **Actors:** Volunteer, Guide
 
