@@ -5,7 +5,7 @@
 ## Adi Malachi
 ## David Shandor
 ## Elhanan Hatin
-**# Education**
+# **Education**
 ***
 We are students in Azrieli - Jerusalem Collage of Engineer
 
