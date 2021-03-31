@@ -1,7 +1,7 @@
 # Organization description:
 Bat Ami is a national service organization that operates and coordinates volunteers in the national service.
 The "Mishlavim" program within the Bat Ami organization works to integrate young people with disabilities into the national service system.
-The "Mishlavim" program recruits high-school graduates (before college) and places them in voluntary settings according to their skills and abilities. After their placement, these young people receive professional guidance from social workers and coordinators within the Mishlavim organization. The aim of the program is to create promotional employment for those young people with disabilities and help them progress while contributing to society.
+The "Mishlavim" program recruits high-school graduates (before college) and places them in a voluntary settings according to their skills and abilities. After their placement, these young people receive professional guidance from social workers and coordinators within the Mishlavim organization. The aim of the program is to create promotional employment for those young people with disabilities and help them progress while contributing to society.
 # The project's target:
 The aim of the project is to create a mobile android application through which both volunteers and their coordinators will be able to follow and be update the volunteer's condition and progress. The app will both allow the volunteers to set goals and their respective coordinators to track their compliance.
 # The main goal:
