@@ -1,14 +1,14 @@
 # Use case Diagram
 
 #  Use case Templates
-### Name: “Fill out form”
+### <u>Name: “Fill out form”</u>
 **Brief Description:** The guide or volunteer will select and open a form and will be able to fill out the various questions presented in the form with answers.
 
 **Actors:** Volunteer, Guide
 
 **Preconditions:** The form must be open to the volunteer, and the user must be logged in.
 
-**Basic flow: **
+**Basic flow:**
 1. User Selects a form.
 2. The system directs to the form page.
 3. User Selects a question text box.
@@ -33,7 +33,7 @@ If a Guide and a volunteer try to fill out the same form, the system will block 
 
 **Preconditions:** Admin must be logged in and in the “view forms” tab
 
-**Basic flow: **     
+**Basic flow:**     
 1. Admin clicks on the “add new form” button.
 2. The system directs to a “create form” page and asks for the form name.
 3. Admin enters the form name.
@@ -63,8 +63,7 @@ if admin did not enter a form name, all temporary changes will be deleted.
 
 **Preconditions:** User is Guide, and must be logged in.
 
-**Basic flow: **
-
+**Basic flow:**
 1. The Guide chooses the “edit volunteer” button for a specific volunteer.
 2. The system redirects the guide to the relevant page.
 3. The guide chooses between editing volunteer details or adding access to form.
