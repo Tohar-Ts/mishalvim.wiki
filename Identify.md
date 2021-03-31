@@ -104,7 +104,7 @@ Otherwise, if the guide chooses to give access to a new form for the volunteer, 
 # personas
 Who are we designing for?
 ### <u>Olaf:</u>
-
+![](https://png.pngtree.com/element_pic/00/16/08/1057aae3fe037e9.jpg)
 He is a volunteer in the Mishlavim program.
 
 He has some kind of mental disability (like autism).
