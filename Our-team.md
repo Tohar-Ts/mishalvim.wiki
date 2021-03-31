@@ -5,8 +5,8 @@
 ### David Shandor
 ### Elchanan Hattin
 # **Education**
-We are all students in Azrieli - Jerusalem Collage of Engineer.
-We are bachelor students in our 3rd year and we are doing this project in the course of "Software engineering in service of the community" 
+We are all students currently enrolled in the Azrieli College of Engineering.
+We are in our 3rd year of Software engineering and we are doing this project as part of the course "Software engineering in service of the community" 
 
 
 
