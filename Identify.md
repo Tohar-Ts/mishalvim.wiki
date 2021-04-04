@@ -89,15 +89,16 @@ Otherwise, if the guide chooses to give access to a new form for the volunteer, 
 4. Admin can add, edit and view forms.
 5. Volunteers can fill out forms and review their old answers. 
 6. Guide can fill a volunteer form on his behalf.
-7. Only a guide can add new volunteers and assign them a username and password.
+7. Only a guide can add new volunteers users and assign them a username and password.
+8. Only admin can add new guides user and assign them a username and password.
 
 ### Functional:
 
-1. The volunteers will login to the system with email address and password.
-2. The system will support 3 user types: volunteers, guides and admin
-3. The system will only support android version 7.0 (nougat) and above.
-4. There will be a logo of the Bat-Ami organization on the loading screen.
-5. The default language is Hebrew. No other languages will be supported.
+1. The system will support 3 user types: volunteers, guides and admin
+2. The system will only support android version 7.0 (nougat) and above.
+3. There will be a logo of the Bat-Ami organization on the loading screen.
+4. The default language is Hebrew. No other languages will be supported.
+5. The system will support user identification via email and password.
 
 
 
