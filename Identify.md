@@ -94,7 +94,7 @@ Otherwise, if the guide chooses to give access to a new form for the volunteer, 
 
 ### Functional:
 
-1. The system will support 3 user types: volunteers, guides and admin
+1. The system will support 3 user types: volunteers, guides and admin.
 2. The system will only support android version 7.0 (nougat) and above.
 3. There will be a logo of the Bat-Ami organization on the loading screen.
 4. The default language is Hebrew. No other languages will be supported.
