@@ -51,47 +51,62 @@ If a Guide and a volunteer try to fill out the same form, the system will block 
 **Alternate Flows:** 
 
 In stage 3, if the admin chooses to edit an existent form: <br/>
-a) The system will show a list of the existing forms.<br/>
-b) The admin chooses 1 form to edit.<br/>
-c) The system will show the chooses form in edit mode, with a button to add a new question.<br/>
-d) If the admin chooses to add a new question- return to stage 6-9.<br/>
-e) User can choose to press the "save changes" button and end the edit mode.<br/>
-f) The system update the form details on the database.<br/>
-g) Go back to stage 12.<br/>
+> a) The system will show a list of the existing forms.<br/>
+> b) The admin chooses 1 form to edit.<br/>
+> c) The system will show the chooses form in edit mode, with a button to add a new question.<br/>
+> d) If the admin chooses to add a new question- return to stage 6-9.<br/>
+> e) User can choose to press the "save changes" button and end the edit mode.<br/>
+> f) The system update the form details on the database.<br/>
+> g) Go back to stage 12.<br/>
 
 In stage 9, if the admin chooses a checkbox answer, he can edit the answer text.<br/>
 In stage 10 - If the admin wants to add another question - he can go back to stage 7.<br/>
 
-**Exception Flows:** Admin closed the app without saving:
-if admin already entered the form name,  all temporary changes will be saved in the new form and admin can access and edit the form again.
+**Exception Flows:**<br/>
+Admin closed the app without saving:<br/>
+if admin already entered the form name,  all temporary changes will be saved in the new form and admin can access and edit the form again.<br/>
 if admin did not enter a form name, all temporary changes will be deleted.
 
 **Post conditions:** the admin can see the new form in the “view all forms” page.
 
-### Name: <u>“Edit volunteer”</u>.
 
-**Brief Description:** The guide can select a volunteer and edit his details or delete the volunteer from the system. 
+### Name: <u>”Manage volunteers”</u>.
 
+**Brief Description:** The guide can either add a new volunteer or edit an existing volunteer's details or delete the volunteer from the system. <br/>
 **Actors:** Guide.
 
-**Preconditions:** User is Guide, and must be logged in.
+**Preconditions:** User is a Guide, and must be logged in.
 
-**Basic flow:**
-1. The Guide chooses the “edit volunteer” button for a specific volunteer.
-2. The system redirects the guide to the relevant page.
-3. The guide chooses between editing volunteer details or adding access to form.
-4. The system redirects to the relevant edit page.
-5. The guide edits the relevant details.
-6. The guide clicks the “save changes” button.
-7. The system will save the changes and redirect the guide back to the volunteers list view page.
+**Basic flow:**<br/>
+1. The system shows the volunteers list with an edit button next to every name, and an “add a new volunteer” button.
+2. The guide chooses the “edit volunteer” button on a specific volunteer.
+3. The system redirects the guide to that specific volunteer page that has 3 buttons: “add access to form” , “edit volunteer detail”, “delete volunteer”.
+4. The guide chooses ”editing volunteer details”.
+5. The system redirects to the edit page.
+6. The guide edits the relevant details.
+7. The guide clicks the “save changes” button.
+8. The system will save the changes and redirect the guide back to the volunteers list view page.
 
-**Alternate Flows:** In stage 3, if the guide chooses to edit volunteer personal details, in stage 5 he will be able to choose the detail field to be 
-changed and save specific fields. 
-Otherwise, if the guide chooses to give access to a new form for the volunteer, the guide will choose a form from a list to give the access and then press a button to confirm the change.
 
-**Exception Flows:** Guide closed the app without saving - all temporary changes will be deleted.
+**Alternate Flows:**<br/>
+In stage 2, if the guide chooses to add a new volunteer instead:<br/>
+a) The system redirects to an empty “edit volunteer details” page. <br/>
+b) The Guide continues from stage 4 until stage 6.<br/>
+c) In stage 7, The user clicks instead the “save volunteer” button.<br/>
+d) In stage 8, The system adds a new volunteer user to the database with all the updated details, and redirects the guide back to the volunteers list view page.<br/>
 
+In stage 4, if the guide chooses to edit volunteer personal details, in stage 5 he will be able to choose the detail field to be changed.<br/>
+In stage 4, if the guide chooses to delete a volunteer user:<br/>
+a) The system pops out “are you sure?” message and an “ok” button or a “dismiss” button.<br/>
+b) The Guide clicks the “ok” button.<br/>
+c) The system deletes the volunteer user from the database.<br/>
+Otherwise, if the guide chooses to give access to a new form for the volunteer, the guide will choose a form from a list to give the access and then press a button to confirm the change.<br/>
+
+**Exception Flows:**<br/>
+ Guide closed the app without saving - all temporary changes will be deleted.<br/>
+If the guide tries to save a new user details without entering the email or password, the system will pop out the message “please enter username and password” and won’t continue to save until these fields are valid.<br/>
 **Post conditions:**  All changes will be saved in the database and both admin and volunteer will see the update.
+
 
 # requirements
 ### non-Functional:
