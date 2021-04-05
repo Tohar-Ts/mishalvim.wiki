@@ -49,18 +49,18 @@ If a Guide and a volunteer try to fill out the same form, the system will block 
 
 **Alternate Flows:** 
 
-In stage 3, if the admin chooses to edit an existent form: 
-a) The system will show a list of the existing forms.
-b) The admin chooses 1 form to edit.
-c) The system will show the chooses form in edit mode, with a button to add a new question.
-d) If the admin chooses to add a new question- return to stage 6-9.
-e) User can choose to press the "save changes" button and end the edit mode.
-f) The system update the form details on the database.
-g) Go back to stage 12.
+In stage 3, if the admin chooses to edit an existent form: <\br>
+a) The system will show a list of the existing forms.<\br>
+b) The admin chooses 1 form to edit.<\br>
+c) The system will show the chooses form in edit mode, with a button to add a new question.<\br>
+d) If the admin chooses to add a new question- return to stage 6-9.<\br>
+e) User can choose to press the "save changes" button and end the edit mode.<\br>
+f) The system update the form details on the database.<\br>
+g) Go back to stage 12.<\br>
+<\br>
 
-
-In stage 4, if the admin chooses a checkbox answer, he can edit the answer text.
-In stage 8 - If the admin wants to add another question - he can go back to stage 5.
+In stage 4, if the admin chooses a checkbox answer, he can edit the answer text.<\br>
+In stage 8 - If the admin wants to add another question - he can go back to stage 5.<\br>
 
 **Exception Flows:** Admin closed the app without saving:
 if admin already entered the form name,  all temporary changes will be saved in the new form and admin can access and edit the form again.
