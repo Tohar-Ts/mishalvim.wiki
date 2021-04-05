@@ -51,13 +51,13 @@ If a Guide and a volunteer try to fill out the same form, the system will block 
 **Alternate Flows:** 
 
 In stage 3, if the admin chooses to edit an existent form: <br/>
-> a) The system will show a list of the existing forms.<br/>
-> b) The admin chooses 1 form to edit.<br/>
-> c) The system will show the chooses form in edit mode, with a button to add a new question.<br/>
-> d) If the admin chooses to add a new question- return to stage 6-9.<br/>
-> e) User can choose to press the "save changes" button and end the edit mode.<br/>
-> f) The system update the form details on the database.<br/>
-> g) Go back to stage 12.<br/>
+ a) The system will show a list of the existing forms.<br/>
+ b) The admin chooses 1 form to edit.<br/>
+ c) The system will show the chooses form in edit mode, with a button to add a new question.<br/>
+ d) If the admin chooses to add a new question- return to stage 6-9.<br/>
+ e) User can choose to press the "save changes" button and end the edit mode.<br/>
+ f) The system update the form details on the database.<br/>
+ g) Go back to stage 12.<br/>
 
 In stage 9, if the admin chooses a checkbox answer, he can edit the answer text.<br/>
 In stage 10 - If the admin wants to add another question - he can go back to stage 7.<br/>
@@ -90,16 +90,16 @@ if admin did not enter a form name, all temporary changes will be deleted.
 
 **Alternate Flows:**<br/>
 In stage 2, if the guide chooses to add a new volunteer instead:<br/>
-a) The system redirects to an empty “edit volunteer details” page. <br/>
-b) The Guide continues from stage 4 until stage 6.<br/>
-c) In stage 7, The user clicks instead the “save volunteer” button.<br/>
-d) In stage 8, The system adds a new volunteer user to the database with all the updated details, and redirects the guide back to the volunteers list view page.<br/>
+ a) The system redirects to an empty “edit volunteer details” page. <br/>
+ b) The Guide continues from stage 4 until stage 6.<br/>
+ c) In stage 7, The user clicks instead the “save volunteer” button.<br/>
+ d) In stage 8, The system adds a new volunteer user to the database with all the updated details, and redirects the guide back to the volunteers list view page.<br/>
 
 In stage 4, if the guide chooses to edit volunteer personal details, in stage 5 he will be able to choose the detail field to be changed.<br/>
 In stage 4, if the guide chooses to delete a volunteer user:<br/>
-a) The system pops out “are you sure?” message and an “ok” button or a “dismiss” button.<br/>
-b) The Guide clicks the “ok” button.<br/>
-c) The system deletes the volunteer user from the database.<br/>
+ a) The system pops out “are you sure?” message and an “ok” button or a “dismiss” button.<br/>
+ b) The Guide clicks the “ok” button.<br/>
+ c) The system deletes the volunteer user from the database.<br/>
 Otherwise, if the guide chooses to give access to a new form for the volunteer, the guide will choose a form from a list to give the access and then press a button to confirm the change.<br/>
 
 **Exception Flows:**<br/>
