@@ -49,9 +49,9 @@ If a Guide and a volunteer try to fill out the same form, the system will block 
 
 **Alternate Flows:** 
 
-In stage 3, if the admin chooses to edit an existent form: </br>
-a) The system will show a list of the existing forms.</br>
-b) The admin chooses 1 form to edit.</br>
+In stage 3, if the admin chooses to edit an existent form: <br/>
+a) The system will show a list of the existing forms.<br/>
+b) The admin chooses 1 form to edit.<br/>
 c) The system will show the chooses form in edit mode, with a button to add a new question.</br>
 d) If the admin chooses to add a new question- return to stage 6-9.<\br>
 e) User can choose to press the "save changes" button and end the edit mode.<\br>
