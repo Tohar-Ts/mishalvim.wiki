@@ -14,7 +14,7 @@
 3. User Selects a question text box.
 4. User Answers the question.
 5. The system saves temporary changes.
-6. Once all questions have been answered - the user can click to save & send .
+6. Once all questions have been answered - the user can click to save & send.
 7. The System saves answers and sends the finished form to the guide.
 8. The system will redirect the User back to the view forms page.
 
@@ -25,28 +25,41 @@ If a Guide and a volunteer try to fill out the same form, the system will block 
 
 **Post Conditions:** The User and the guide will be able to see the saved answers.
 
-### Name: <u>“Add new form”</u>.
+### Name: <u>“Manage Forms”</u>.
 
-**Brief Description:** The admin has the ability to add a new form to the database.
+**Brief Description:** The admin has the ability to manage forms, add new forms, and edit existing forms on the database.
 
 **Actors:**  Admin.
 
 **Preconditions:** Admin must be logged in and in the “view forms” tab.
 
 **Basic flow:**     
-1. Admin clicks on the “add new form” button.
-2. The system directs to a “create form” page and asks for the form name.
-3. Admin enters the form name.
-4. System saves and directs to an empty edit form page.
-5. Admin clicks on “add a question” and edits the question text.
-6. System saves and asks for the answer type  - checkbox or text box.
-7. Admin chooses answer type.
-8. Admin clicks “save question”.
-9. Admin clicks “save form”.
-10. System saves and adds the new form to the database.
-11. The system will redirect the Admin back to the view forms page.
+1. Admin clicks on the “Manage forms” button.
+2. The system directs to the “Manage form” page and then the user can choose between edit form or add a new form.
+3. The admin chooses to add a new form.
+4. Admin enters the form name.
+5. System saves and directs to an empty edit form page.
+6. Admin clicks on “add a question” and edits the question text.
+7. System saves and asks for the answer type  - checkbox or text box.
+8. Admin chooses answer type.
+9. Admin clicks “save question”.
+10. Admin clicks “save form”.
+11. System saves and adds the new form to the database.
+12. The system will redirect the Admin back to the view forms page.
 
-**Alternate Flows:** In stage 4, if the admin chooses a checkbox answer, he can edit the answer text.
+**Alternate Flows:** 
+
+In stage 3, if the admin chooses to edit an existent form: 
+a) The system will show a list of the existing forms.
+b) The admin chooses 1 form to edit.
+c) The system will show the chooses form in edit mode, with a button to add a new question.
+d) If the admin chooses to add a new question- return to stage 6-9.
+e) User can choose to press the "save changes" button and end the edit mode.
+f) The system update the form details on the database.
+g) Go back to stage 12.
+
+
+In stage 4, if the admin chooses a checkbox answer, he can edit the answer text.
 In stage 8 - If the admin wants to add another question - he can go back to stage 5.
 
 **Exception Flows:** Admin closed the app without saving:
