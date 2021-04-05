@@ -95,7 +95,6 @@ In stage 2, if the guide chooses to add a new volunteer instead:<br/>
  c) In stage 7, The user clicks instead the “save volunteer” button.<br/>
  d) In stage 8, The system adds a new volunteer user to the database with all the updated details, and redirects the guide back to the volunteers list view page.<br/>
 
-In stage 4, if the guide chooses to edit volunteer personal details, in stage 5 he will be able to choose the detail field to be changed.<br/>
 In stage 4, if the guide chooses to delete a volunteer user:<br/>
  a) The system pops out “are you sure?” message and an “ok” button or a “dismiss” button.<br/>
  b) The Guide clicks the “ok” button.<br/>
