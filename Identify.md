@@ -35,17 +35,18 @@ If a Guide and a volunteer try to fill out the same form, the system will block 
 
 **Basic flow:**     
 1. Admin clicks on the “Manage forms” button.
-2. The system directs to the “Manage form” page and then the user can choose between edit form or add a new form.
+2. The system shows 2 buttons: "edit form" and "add a new form".
 3. The admin chooses to add a new form.
-4. Admin enters the form name.
-5. System saves and directs to an empty edit form page.
-6. Admin clicks on “add a question” and edits the question text.
-7. System saves and asks for the answer type  - checkbox or text box.
-8. Admin chooses answer type.
-9. Admin clicks “save question”.
-10. Admin clicks “save form”.
-11. System saves and adds the new form to the database.
-12. The system will redirect the Admin back to the view forms page.
+4. The system asks for the form name.
+5. Admin enters the form name.
+6. System saves and directs to an empty edit form page.
+7. Admin clicks on “add a question” and edits the question text.
+8. System saves and asks for the answer type  - checkbox or text box.
+9. Admin chooses answer type.
+10. Admin clicks “save question”.
+11. Admin clicks “save form”.
+12. System saves and adds the new form to the database.
+13. The system will redirect the Admin back to the view forms page.
 
 **Alternate Flows:** 
 
@@ -58,8 +59,8 @@ e) User can choose to press the "save changes" button and end the edit mode.<br/
 f) The system update the form details on the database.<br/>
 g) Go back to stage 12.<br/>
 
-In stage 4, if the admin chooses a checkbox answer, he can edit the answer text.<br/>
-In stage 8 - If the admin wants to add another question - he can go back to stage 5.<br/>
+In stage 9, if the admin chooses a checkbox answer, he can edit the answer text.<br/>
+In stage 10 - If the admin wants to add another question - he can go back to stage 7.<br/>
 
 **Exception Flows:** Admin closed the app without saving:
 if admin already entered the form name,  all temporary changes will be saved in the new form and admin can access and edit the form again.
