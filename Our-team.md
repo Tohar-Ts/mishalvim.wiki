@@ -1,6 +1,6 @@
 # **Our dream team:**
 ### Tohar Tsvitman
-### Ayelt Gibli
+### Ayelet Gibli
 ### Adi Malachi
 ### David Shandor
 ### Elchanan Hattin
