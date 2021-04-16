@@ -1,7 +1,7 @@
 # app flow:
 ## 1. volunteer:
 ![](https://github.com/Tohar-Ts/mishalvim/blob/main/images/volunteers.jpg)<br/>
-##  2. guides:
+##  2. guide:
 ![](https://github.com/Tohar-Ts/mishalvim/blob/main/images/guides.jpg)<br/>
 ##  3. admin:
 ![](https://github.com/Tohar-Ts/mishalvim/blob/main/images/admin.jpg)<br/>
