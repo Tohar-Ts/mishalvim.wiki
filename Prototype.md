@@ -1,9 +1,9 @@
-# app flow:<br/><br/>
-### 1. volunteer:<br/>
+# app flow:
+### 1. volunteer:
 ![](https://github.com/Tohar-Ts/mishalvim/blob/main/images/volunteers.jpg)<br/>
-### 2. guides:<br/>
+### 2. guides:
 ![](https://github.com/Tohar-Ts/mishalvim/blob/main/images/guides.jpg)<br/>
-### 3. admin:<br/>
+### 3. admin:
 ![](https://github.com/Tohar-Ts/mishalvim/blob/main/images/admin.jpg)<br/>
 # app screens:<br/><br/>
 ### 1. Login screen:<br/><br/>
