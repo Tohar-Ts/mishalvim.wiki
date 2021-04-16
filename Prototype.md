@@ -1,14 +1,14 @@
-# Application screens
-* ### app flow<br/><br/>
-1. volunteer:
+# app flow:<br/><br/>
+### 1. volunteer:<br/>
 ![](https://github.com/Tohar-Ts/mishalvim/blob/main/images/volunteers.jpg)<br/>
-2. guides:<br/>
+### 2. guides:<br/>
 ![](https://github.com/Tohar-Ts/mishalvim/blob/main/images/guides.jpg)<br/>
-3. admine:<br/>
+### 3. admin:<br/>
 ![](https://github.com/Tohar-Ts/mishalvim/blob/main/images/admin.jpg)<br/>
-* ### Login screen:<br/><br/>
+# app screens:<br/><br/>
+### 1. Login screen:<br/><br/>
 ![](https://github.com/Tohar-Ts/mishalvim/blob/main/images/%D7%9E%D7%A1%D7%9B%D7%99%D7%9D/login.jpg)
-* ### Volunteers screens:<br/><br/>
+### 2. Volunteers screens:<br/><br/>
 main screen<br/>
 ![](https://github.com/Tohar-Ts/mishalvim/blob/main/images/%D7%9E%D7%A1%D7%9B%D7%99%D7%9D/volunteer.jpg)<br/>
 fill out form <br/>
