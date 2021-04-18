@@ -118,8 +118,6 @@ If the guide tries to save a new user details without entering the email or pass
 4. Admin can add, edit and view forms.
 5. Volunteers can fill out forms and review their old answers. 
 6. Guide can fill a volunteer form on his behalf.
-7. Only a guide can add new volunteers users and assign them a username and password.
-8. Only admin can add new guides user and assign them a username and password.
 
 ### Functional:
 
@@ -127,7 +125,8 @@ If the guide tries to save a new user details without entering the email or pass
 2. The system will only support android version 7.0 (nougat) and above.
 3. The default language is Hebrew. No other languages will be supported.
 4. The system will support user identification via email and password.
-
+5. Only a guide can add new volunteers users and assign them a username and password.
+6. Only admin can add new guides user and assign them a username and password.
 
 
 # personas
