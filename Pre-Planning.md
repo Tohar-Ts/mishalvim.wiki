@@ -109,8 +109,8 @@ If the guide tries to save a new user details without entering the email or pass
 **Post conditions:**  All changes will be saved in the database and both admin and volunteer will see the update.
 
 
-# requirements
-### non-Functional:
+# Requirements
+### Non-Functional:
 
 1. The volunteers can only access forms that the guide assigned to him.
 2. The font in the application will be large and in contrast colors.
@@ -129,7 +129,7 @@ If the guide tries to save a new user details without entering the email or pass
 6. Only admin can add new guides user and assign them a username and password.
 
 
-# personas
+# Personas
 Who are we designing for?
 ### <u>Olaf:</u>
 He is a volunteer in the Mishlavim program.
