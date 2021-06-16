@@ -7,6 +7,19 @@
 ## Admin screens:
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20guide%20list.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20guide%20list%20menu.jpg" width="200" height="400">
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20forms%20list.jpg" width="200" height="400">
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20view%20guide%20volunteers.jpg" width="200" height="400">
+
 
 ## Guide screens:
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/guide%20volu%20list.jpg" width="200" height="400">
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/guide%20volu%20list%20menu.jpg" width="200" height="400">
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/guide%20reports.jpg" width="200" height="400">
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/guide%20open%20form.jpg" width="200" height="400">
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/guide%20open%20form%20menu.jpg" width="200" height="400">
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/guide%20add%20volu.jpg" width="200" height="400">
+
+
 ## Volunteer screens:
+
+
