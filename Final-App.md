@@ -1,6 +1,6 @@
 # The final app product
 ## Login screens:
-![splash](https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/SPLASH.jpg){:height="10%" width="10%"}
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/SPLASH.jpg" width="400" height="790">
 ![login](https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/login.JPG)
 ## Admin screens:
 ## Guide screens:
