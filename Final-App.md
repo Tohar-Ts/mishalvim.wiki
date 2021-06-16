@@ -1,4 +1,4 @@
-# The final app product.
+# The final app product
 ## Login screens:
 ## Admin screens:
 ## Guide screens:
