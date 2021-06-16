@@ -2,6 +2,7 @@
 ## Login screens:
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/SPLASH.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/login.JPG" width="200" height="400">
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/forget%20password.jpg" width="200" height="400">
 
 
 ## Admin screens:
@@ -21,6 +22,7 @@
 
 
 ## Volunteer screens:
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/volu%20main%20open%20form.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/volu%20main.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/volu%20fii%20out%20first%20question.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/volu%20fill%20out%20middle%20question.jpg" width="200" height="400">
