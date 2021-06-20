@@ -16,9 +16,9 @@
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20create%20form.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20menu.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20forms%20list.jpg" width="200" height="400">
-https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20view%20form.jpg
-https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20edit%20form%20alert.jpg
-https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20edit%20form.jpg
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20view%20form.jpg" width="200" height="400">
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20edit%20form%20alert.jpg" width="200" height="400">
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20edit%20form.jpg" width="200" height="400">
 
 ## Guide screens:
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/guide%20volu%20list.jpg" width="200" height="400">
@@ -30,8 +30,8 @@ https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20e
 
 
 ## Volunteer screens:
-<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/volu%20main%20open%20form.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/volu%20main.jpg" width="200" height="400">
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/volu%20main%20open%20form.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/volu%20fii%20out%20first%20question.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/volu%20fill%20out%20middle%20question.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/volu%20fill%20out%20last%20question.jpg" width="200" height="400">
