@@ -8,7 +8,6 @@
 ## Admin screens:
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20guide%20list.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20guide%20list%20menu.jpg" width="200" height="400">
-<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20forms%20list.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20view%20guide%20volunteers.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20view%20guide%20volu%20menu.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20move%20volu.jpg" width="200" height="400">
@@ -16,7 +15,10 @@
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20add%20user%20choose%20guide.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20create%20form.jpg" width="200" height="400">
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20menu.jpg" width="200" height="400">
-
+<img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20forms%20list.jpg" width="200" height="400">
+https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20view%20form.jpg
+https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20edit%20form%20alert.jpg
+https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/admin%20edit%20form.jpg
 
 ## Guide screens:
 <img src="https://github.com/Tohar-Ts/mishalvim/blob/main/images/final%20screens/guide%20volu%20list.jpg" width="200" height="400">
